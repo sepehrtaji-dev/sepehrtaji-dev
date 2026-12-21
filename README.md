@@ -66,10 +66,10 @@ STATUS    Always experimenting
       <a href="https://github.com/sepehrtaji-dev/Nova-agent"><img src="https://img.shields.io/badge/OPEN%20PROJECT-00d9bd?style=flat-square&logo=github&logoColor=00110f" alt="Open Nova Agent" /></a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/sepehrtaji-dev/AxiomForge">AXIOMFORGE / ML</a></h3>
-      A machine-learning project exploring model architecture, training, inference, and practical experimentation.
+      <h3><a href="https://github.com/sepehrtaji-dev/TajiTiny-Assistance">TAJI-TINY / LOCAL AI ASSISTANT</a></h3>
+      A fully local AI research assistant powered by Ollama, with a desktop interface, web research, source extraction, and cited answers.
       <br/><br/>
-      <a href="https://github.com/sepehrtaji-dev/AxiomForge"><img src="https://img.shields.io/badge/OPEN%20PROJECT-00d9bd?style=flat-square&logo=github&logoColor=00110f" alt="Open AxiomForge" /></a>
+      <a href="https://github.com/sepehrtaji-dev/TajiTiny-Assistance"><img src="https://img.shields.io/badge/OPEN%20PROJECT-00d9bd?style=flat-square&logo=github&logoColor=00110f" alt="Open Taji-Tiny Assistance" /></a>
     </td>
   </tr>
   <tr>

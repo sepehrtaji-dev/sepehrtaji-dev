@@ -118,7 +118,14 @@ STATUS    Always experimenting
 <!-- ACTIVITY_TABLE_START -->
 | Date | Repository | Commit |
 |:--|:--|:--|
-| Activity table will populate after the workflow's first run. | | |
+| 2026-11-29 | [AxiomForge](https://github.com/sepehrtaji-dev/AxiomForge) | [Correct gradient accumulation for final partial batch](https://github.com/sepehrtaji-dev/AxiomForge/commit/a3f3b74f0b5e7fe9e43b9224fb8dfaf7dbc20ad8) |
+| 2026-11-21 | [Grocery-Image-Classification-DL-model](https://github.com/sepehrtaji-dev/Grocery-Image-Classification-DL-model) | [Update README.md](https://github.com/sepehrtaji-dev/Grocery-Image-Classification-DL-model/commit/a7197c30546f252e5ec34d61f75303362a1d77c6) |
+| 2026-11-18 | [human-design](https://github.com/sepehrtaji-dev/human-design) | [Add final design audit and repair loop](https://github.com/sepehrtaji-dev/human-design/commit/69fd39b15f281968f4d10dbe2c882453006774ae) |
+| 2026-11-15 | [Nova-agent](https://github.com/sepehrtaji-dev/Nova-agent) | [fix(local): apply NO_PROXY before the ollama client is built (#56)](https://github.com/sepehrtaji-dev/Nova-agent/commit/a5c9be8b67874ebbb80f8c8f4e219b30cbc09d57) |
+| 2026-11-01 | [Github-readme-summerizer](https://github.com/sepehrtaji-dev/Github-readme-summerizer) | [README was added](https://github.com/sepehrtaji-dev/Github-readme-summerizer/commit/ac826af69c6cec3468eb3cfa073579603b6707e8) |
+| 2026-10-29 | [TajiTiny-Assistance](https://github.com/sepehrtaji-dev/TajiTiny-Assistance) | [Readme was added](https://github.com/sepehrtaji-dev/TajiTiny-Assistance/commit/209bdef79a7de6c80026fc6d41a73393f586c195) |
+| 2026-10-28 | [MineStone-scaner](https://github.com/sepehrtaji-dev/MineStone-scaner) | [Porject was done](https://github.com/sepehrtaji-dev/MineStone-scaner/commit/94d9b5bc1ae1982e0767cd8d3a5a615906ea3b3f) |
+| 2026-10-26 | [Infectious-Net](https://github.com/sepehrtaji-dev/Infectious-Net) | [License and readme were added](https://github.com/sepehrtaji-dev/Infectious-Net/commit/9f323720179519787e1e8e27fea4e93003524dfd) |
 <!-- ACTIVITY_TABLE_END -->
 
 <sub>Recent public repository commits are refreshed automatically by GitHub Actions.</sub>

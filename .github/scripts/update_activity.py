@@ -27,7 +27,7 @@ def github_get(path):
 
 
 def clean_cell(value):
-    return re.sub(r"\\s+", " ", str(value)).replace("|", "\\|").strip()
+    return re.sub(r"\s+", " ", str(value)).replace("|", r"\|").strip()
 
 
 def main():
@@ -84,9 +84,9 @@ def main():
     if start < 0 or end < 0 or end <= start:
         raise RuntimeError("Activity table markers are missing or out of order.")
 
-    updated = content[:start + len(START)] + "\\n" + "\\n".join(rows) + "\\n" + content[end:]
+    updated = content[:start + len(START)] + "\n" + "\n".join(rows) + "\n" + content[end:]
     if updated != content:
-        with open(README, "w", encoding="utf-8", newline="\\n") as file:
+        with open(README, "w", encoding="utf-8") as file:
             file.write(updated)
 
 
